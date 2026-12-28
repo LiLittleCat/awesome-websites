@@ -19,6 +19,10 @@ A curated list of awesome websites.
 
 ## Tools
 
+- [号码通查](https://zangxixitech.cn) - Chinese phone-number label lookup (free lookup; label clearing is paid per case via a partner link).
+- [号通查](https://524900.xyz) - Pre-submission format pre-check and guidance for Chinese mobile two-factor and legal-representative number verification; it does not issue consistency conclusions.
+- [练学宝 SkillXM](https://skillxm.cn) - Free primary-school practice tools (mental math, pinyin, handwriting worksheets); freemium membership for unlimited exports.
+
 ### Chrome Extensions
 
 - [Simple Outliner](https://chrome.google.com/webstore/detail/simple-outliner-%E6%99%BA%E8%83%BD%E7%BD%91%E9%A1%B5%E5%A4%A7%E7%BA%B2/ppdjhggfcaenclmimmdigbcglfoklgaf) - Displays a table of contents for every web page, making it easier to read/navigate long articles, documentations and online books.
