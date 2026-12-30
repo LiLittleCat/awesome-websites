@@ -19,6 +19,8 @@ A curated list of awesome websites.
 
 ## Tools
 
+- [Eat the Earth Guide: Utensil Calculator](https://www.eattheearthguide.fyi/upgrades) - Free English/Chinese browser calculator for calorie gaps across all 15 Eat the Earth utensils.
+
 ### Chrome Extensions
 
 - [Simple Outliner](https://chrome.google.com/webstore/detail/simple-outliner-%E6%99%BA%E8%83%BD%E7%BD%91%E9%A1%B5%E5%A4%A7%E7%BA%B2/ppdjhggfcaenclmimmdigbcglfoklgaf) - Displays a table of contents for every web page, making it easier to read/navigate long articles, documentations and online books.
